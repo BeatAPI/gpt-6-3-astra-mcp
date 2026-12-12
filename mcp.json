@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gpt-6-3-astra": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@beatapi/gpt-6-3-astra-mcp@0.1.0"
+      ]
+    }
+  }
+}

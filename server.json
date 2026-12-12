@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BeatAPI/gpt-6-3-astra-mcp",
+  "title": "GPT-6.3 Astra on BeatAPI",
+  "description": "Use Astra Responses, plan time-budgeted projects and compare token costs.",
+  "version": "0.1.0",
+  "websiteUrl": "https://beatapi.io/mcp",
+  "repository": {
+    "url": "https://github.com/BeatAPI/gpt-6-3-astra-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@beatapi/gpt-6-3-astra-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BEATAPI_API_KEY",
+          "description": "Required for paid Responses requests. Offline tools run without a key.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

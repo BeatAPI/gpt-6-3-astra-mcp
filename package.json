@@ -1,0 +1,38 @@
+{
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "BeatAPI",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "~5.8.3"
+  },
+  "name": "@beatapi/gpt-6-3-astra-mcp",
+  "type": "module",
+  "mcpName": "io.github.BeatAPI/gpt-6-3-astra-mcp",
+  "bin": {
+    "gpt-6-3-astra-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "configs",
+    "server.json",
+    "assets/readme-hero.webp"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "description": "Plan a time budget, estimate token costs and call Astra from an MCP client.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/gpt-6-3-astra-mcp.git"
+  },
+  "homepage": "https://beatapi.io/gpt-6-3-astra-api"
+}
