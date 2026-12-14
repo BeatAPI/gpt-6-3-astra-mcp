@@ -8,7 +8,31 @@ Plan a time budget, estimate token costs and call Astra from an MCP client.
 
 ## Choose a connection
 
-For a managed connection, start with [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp). Its page lists supported clients and tools. The four tool names below belong to this local stdio server.
+For a managed connection, start with [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp). Its page lists supported clients and tools. The four tool names below belong to this stdio server (`io.github.BeatAPI/gpt-6-3-astra-mcp`).
+
+### Quick start via npm (`npx`)
+
+```json
+{
+  "mcpServers": {
+    "gpt-6-3-astra": {
+      "command": "npx",
+      "args": ["-y", "@beatapi/gpt-6-3-astra-mcp"],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}
+```
+
+Or run directly from a shell:
+
+```sh
+npx -y @beatapi/gpt-6-3-astra-mcp
+```
+
+### Build from source or Docker
 
 ```sh
 npm ci
