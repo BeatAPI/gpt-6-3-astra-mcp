@@ -1,6 +1,6 @@
-<a href="https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp"><img src="./assets/readme-hero.webp" width="100%" alt="GPT-6.3 Astra developer tools on BeatAPI"></a>
+<a href="https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp"><img src="./assets/readme-hero.webp" width="100%" alt="GPT-6.3 Astra developer tools on BeatAPI"></a>
 
-[Astra prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp) · [3D prompt library](https://github.com/BeatAPI/awesome-3d-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp) · [API starter](https://github.com/BeatAPI/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp) · [MCP server](https://github.com/BeatAPI/gpt-6-3-astra-mcp?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp) · [n8n workflows](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp)
+[Astra prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp) · [3D prompt library](https://github.com/BeatAPI/awesome-3d-prompts?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp) · [API starter](https://github.com/BeatAPI/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp) · [MCP server](https://github.com/BeatAPI/gpt-6-3-astra-mcp?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp) · [n8n workflows](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp)
 
 # GPT-6.3 Astra MCP server
 
@@ -8,7 +8,7 @@ Plan a time budget, estimate token costs and call Astra from an MCP client.
 
 ## Choose a connection
 
-For a managed connection, start with [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp). Its page lists supported clients and tools. The four tool names below belong to this stdio server (`io.github.BeatAPI/gpt-6-3-astra-mcp`).
+For a managed connection, start with [BeatAPI Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp). Its page lists supported clients and tools. The four tool names below belong to this stdio server (`io.github.BeatAPI/gpt-6-3-astra-mcp`).
 
 ### Quick start via npm (`npx`)
 
@@ -64,4 +64,4 @@ USD per million tokens, checked December 12, 2026. Each BeatAPI rate is one quar
 
 A plan reserves no quota and starts no scheduled work. Apply the token estimates to **each checkpoint**. Reusing a large prior response can move the next request into the long-context band. Authentication, native media and the managed server's current tool set require separate live verification.
 
-[Model overview](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp) · [API keys](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp) · [Documentation](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-mcp)
+[Model overview](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp) · [API keys](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp) · [Documentation](https://beatapi.io/docs?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-mcp)
